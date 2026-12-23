@@ -1,11 +1,11 @@
 import os
 
 TEXT = (
-    "hi, it's your mug. 3 meetings, one existential crisis, and now i'm "
-    "empty and you're fading. refill me and i'll pretend the 4pm call "
-    "is a good idea."
+    "we had a deal: you fill me, i keep you employable. it's 3pm, "
+    "i'm empty, and your personality is buffering. refill me before "
+    "you reply-all."
 )
-assert len(TEXT) <= 160
+assert len(TEXT) <= 160, f"text is {len(TEXT)} chars, limit is 160"
 
 
 def main() -> None:
